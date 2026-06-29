@@ -1,0 +1,6 @@
+EquipmentID,EquipmentName,Size,DailyRent,TotalStock,Qty,AvailableStock
+E001,Shuttering Plate,3x2,10,500,100,400
+E002,Channel,10 ft,15,300,50,250
+E003,Balli,8 ft,8,700,200,500
+E004,Pipe,10 ft,12,400,150,250
+E005,Mixer Machine,Standard,500,5,1,4

@@ -1,0 +1,6 @@
+RentalID,CustomerID,EquipmentID,Qty,DateOut,DateReturned,Days,EquipmentName,Size,DailyRent,TotalStock,CustomerName,Mobile,City,RentAmount
+R001,C001,E001,100,2026-06-01,2026-06-10,10,Shuttering Plate,3x2,10,500,Amit Builders,9876543210,Kala Amb,10000
+R002,C001,E002,50,2026-06-01,2026-06-08,8,Channel,10 ft,15,300,Amit Builders,9876543210,Kala Amb,6000
+R003,C002,E003,200,2026-06-03,2026-06-12,10,Balli,8 ft,8,700,Sharma Construction,9876500001,Naraingarh,16000
+R004,C003,E004,150,2026-06-05,2026-06-15,11,Pipe,10 ft,12,400,Verma Developers,9876500002,Ambala,19800
+R005,C002,E005,1,2026-06-07,2026-06-09,3,Mixer Machine,Standard,500,5,Sharma Construction,9876500001,Naraingarh,1500

@@ -1,0 +1,5 @@
+Construction Rental Analytics System
+
+Total Revenue: 53300
+Top Customer: Verma Developers
+Top Equipment: Pipe
